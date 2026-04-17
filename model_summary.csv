@@ -1,0 +1,2 @@
+model_type,n_estimators_used,features_drug,features_protein,features_total,train_r2,test_r2,train_rmse,test_rmse,train_mae,test_mae,cv_r2_mean,cv_r2_std,n_train,n_test,n_drugs,n_proteins
+XGBRegressor,800,1036,130,1166,0.9120408892631531,0.6384273767471313,0.2911406894745799,0.5779535967389114,0.20407721400260925,0.3920222222805023,0.6152268409729004,0.010572111621968635,17629,4408,68,433
